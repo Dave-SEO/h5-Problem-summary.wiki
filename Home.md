@@ -35,3 +35,12 @@ https://iview.github.io/iview-admin/#/login
          };
         
     }
+http://blog.csdn.net/wuhuang1997/article/details/78050112
+//移动号码校验正则
+Pattern mob = Pattern.compile("(^((13[4-9])|147|(15[0|1|2|7|8|9])|178|(18[2|3|4|7|8]))\\d{8}$)|(^1705\\d{7}$)");
+
+//联通号码校验正则
+Pattern um = Pattern.compile("(^((13[0-2])|145|(15[5|6])|17[5|6]|(18[5|6]))\\d{8}$)|(^1709\\d{7}$)");
+
+//电信号码校验正则
+Pattern tel = Pattern.compile("(^(133|153|173|177|(18[0|1|9]))\\d{8}$)|(^1(349|700)\\d{7}$)");
