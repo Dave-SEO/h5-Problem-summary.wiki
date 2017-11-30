@@ -1,9 +1,11 @@
 https://yiiouo.github.io/page/3/
 Welcome to the h5-Problem-summary wiki!
 https://iview.github.io/iview-admin/#/login
-https://segmentfault.com/a/1190000009544924#articleHeader30
-http://www.cnblogs.com/jack-Star/p/3880039.html
+######https://segmentfault.com/a/1190000009544924#articleHeader30
+######http://www.cnblogs.com/jack-Star/p/3880039.html
 ###### http://www.jianshu.com/p/eff145fb815b
+######24个Web前端人员不能错过的在线检测网站汇总
+######http://url.cn/5gXx7c6
 ## IOS处理点空白处不自动失去焦点的问题
      objBlurFun("input");
     //如果不是当前触摸点不在input上,那么都失去焦点
