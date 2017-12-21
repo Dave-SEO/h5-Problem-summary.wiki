@@ -8,6 +8,7 @@ https://iview.github.io/iview-admin/#/login
 ######http://url.cn/5gXx7c6
 #### http://autoprefixer.github.io/   前端懒得写兼容？看看这个，一步搞定
 ##### https://juejin.im/entry/599d4cb96fb9a024a27bf090 插件
+#####https://juejin.im/entry/59b126c46fb9a02487556964 socket.io中文文档
 ## IOS处理点空白处不自动失去焦点的问题
      objBlurFun("input");
     //如果不是当前触摸点不在input上,那么都失去焦点
