@@ -9,6 +9,17 @@ https://iview.github.io/iview-admin/#/login
 #### http://autoprefixer.github.io/   前端懒得写兼容？看看这个，一步搞定
 ##### https://juejin.im/entry/599d4cb96fb9a024a27bf090 插件
 #####https://juejin.im/entry/59b126c46fb9a02487556964 socket.io中文文档
+#####IOS中position:fixed弹出框中的input出现光标错位的问题
+ios11发布后，测试人员反馈回来，键盘弹起时，input光标会定位不准。
+
+后来查了资料，原来是position：fixed，和input一起使用会出现的bug。应该来说，是fixed在移动端支持不怎么好。
+
+解决方案是弹出表单时,给body加一个高度
+var h=$(window).height(); 
+$("body,html").css({"overflow":"hidden","height":h+"px"});
+当然,最后别忘了点击关闭弹窗的时候, 将页面恢复默认值
+
+$("body,html").css({"overflow":"auto","height":"auto"}); https://www.cnblogs.com/NatChen/p/7941133.html
 ## IOS处理点空白处不自动失去焦点的问题
      objBlurFun("input");
     //如果不是当前触摸点不在input上,那么都失去焦点
