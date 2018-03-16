@@ -64,3 +64,25 @@ Pattern um = Pattern.compile("(^((13[0-2])|145|(15[5|6])|17[5|6]|(18[5|6]))\\d{8
 
 //电信号码校验正则
 Pattern tel = Pattern.compile("(^(133|153|173|177|(18[0|1|9]))\\d{8}$)|(^1(349|700)\\d{7}$)");
+
+
+
+
+
+ var attr =[{data:'2017-1-3',cont:1},{data:'2017-1-3',cont:2},{data:'2017-1-3',cont:3},{data:'2017-1-3',cont:4},{data:'2017-1-3',cont:5},{data:'2017-1-4',cont:1},{data:'2017-1-4',cont:2},{data:'2017-1-4',cont:3},{data:'2017-1-4',cont:4},{data:'2017-1-4',cont:5}];
+
+    function test(arr) {
+        const list=[]
+        for (let x of arr) {
+
+            const i=list.length-1
+
+            if (i>=0&&list[i].data===x.data){
+                list[i].cont.push(x.cont)
+            } else {
+                list.push({data:x.data,cont:[x.cont]})
+            }
+        }
+        return list
+    }
+    console.log(test(attr))
