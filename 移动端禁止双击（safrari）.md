@@ -1,3 +1,4 @@
+```javascript
 window.onload=function () {
       document.addEventListener('touchstart',function (event) {
         if(event.touches.length>1){
@@ -13,3 +14,4 @@ window.onload=function () {
         lastTouchEnd=now;
       },false)
     }
+```
